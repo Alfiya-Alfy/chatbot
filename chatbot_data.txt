@@ -1,0 +1,12 @@
+hi
+hello
+hey
+i am fine thank you
+my name is ai chatbot
+i was created using python and django
+python is a programming language
+django is a python web framework
+bye
+goodbye
+thank you
+you are welcome
